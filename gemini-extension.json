@@ -1,0 +1,26 @@
+{
+  "name": "ezstat",
+  "version": "1.0.0",
+  "description": "Record counters and values, read stats, ask questions about your metrics, and set webhook or Slack alerts with EzStat, a simple hosted metrics API.",
+  "mcpServers": {
+    "ezstat": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ezstat-mcp-server"
+      ],
+      "env": {
+        "EZSTAT_API_KEY": "${EZSTAT_API_KEY}"
+      }
+    }
+  },
+  "contextFileName": "GEMINI.md",
+  "settings": [
+    {
+      "name": "EzStat API key",
+      "description": "Your EzStat API key. Create one free (no card) at https://ezstat.dev/?ref=gemini-extension",
+      "envVar": "EZSTAT_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
