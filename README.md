@@ -11,7 +11,8 @@ This package lets your AI agent record and read metrics and manage alerts.
 
 - **Skill `ezstat-metrics`:** teaches the agent when and how to record counters and
   values, read stats, set alerts, and instrument code safely (curl or MCP).
-- **EzStat MCP server** (on paid plans) with seven tools:
+- **EzStat MCP server** (works on every plan, within plan limits) with seven tools:
+
 
 | Tool | What it does |
 | --- | --- |
@@ -32,12 +33,13 @@ gemini extensions install https://github.com/clira-dev/ezstat-gemini-extension
 Gemini CLI asks for your EzStat API key during install and stores it in the system
 keychain. The extension runs the EzStat MCP server locally with `npx` (Node.js 18+).
 
-You need an EzStat API key: create one at https://ezstat.dev/?ref=gemini-extension (the Free plan needs no card). MCP is on paid plans.
+You need an EzStat API key: create one at https://ezstat.dev/?ref=gemini-extension (the Free plan needs no card). MCP works on every plan, within plan limits.
 Keep the key out of git; every option below reads it from your settings or environment.
 
 ## Plans
 
-Free $0 (no card, 10 stats, 300,000 datapoints/month, 30-day retention). Indie $19, Pro $49, Scale $99 per month (USD). Threshold alerts by webhook or Slack from Indie up; Smart Alerts on Pro. MCP is on paid plans. Email alerts are coming soon. See https://ezstat.dev/pricing?ref=gemini-extension.
+Free $0 (no card, 10 stats, 300,000 datapoints/month, 30-day retention). Indie $19, Pro $49, Scale $99 per month (USD). Threshold alerts by webhook or Slack from Indie up; Smart Alerts on Pro. MCP works on every plan, within plan limits. Email alerts are coming soon. See https://ezstat.dev/pricing?ref=gemini-extension.
+
 
 ## Links
 
